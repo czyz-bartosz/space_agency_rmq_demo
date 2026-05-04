@@ -1,0 +1,3 @@
+#!/bin/bash
+
+go run agency/main.go esa

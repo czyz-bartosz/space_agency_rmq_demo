@@ -1,0 +1,3 @@
+#!/bin/bash
+
+go run carrier2/main.go inpost
